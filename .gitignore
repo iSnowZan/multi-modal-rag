@@ -21,8 +21,9 @@ env/
 logs/
 
 # Project data and generated training artifacts
-digit-recognizer/
+# digit-recognizer/
 checkpoints/
+iframe_figures/
 *.pt
 *.pth
 
